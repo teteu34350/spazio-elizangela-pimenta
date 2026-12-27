@@ -6,6 +6,5 @@ https://teteu34350.github.io/spazio-elizangela-pimenta/
 HTML, CSS e JavaScript puros, sem etapa de build.
 
 - WhatsApp: `FONE` em `app.js` (e nos links `wa.me` de `index.html`)
-- Cores e formatos: `CORES` e `FORMAS` em `app.js`
-- Fotos da galeria: pasta `img/` e lista `FOTOS` em `app.js`
+- Fotos: pasta `img/`, usadas em `index.html`
 - Para aparecer no Google: remover a linha `noindex` de `index.html`
